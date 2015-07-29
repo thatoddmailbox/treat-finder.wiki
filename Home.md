@@ -5,6 +5,6 @@ Welcome to the treat-finder wiki!
 * Click button
 * Get a name of a place, address, latitude, longitude
 
-Our user is people who want treats.
+Our user is people who want *edible* treats and don't know the area.
 
 It solves the problem of hunger.
